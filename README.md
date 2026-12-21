@@ -73,6 +73,8 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 - **Über mich**: Porträt bleibt stehen, die Bio baut sich Wort für Wort auf.
 - **404-Seite**: zwei Augen folgen dem Mauszeiger und blinzeln.
 
+Screenshots und die Entwicklung der wichtigsten Designanpassungen: **[Design-Verlauf](docs/DESIGN-VERLAUF.md)**
+
 ### Vorgehen in Phasen
 
 1. Analyse der alten Website und Planung (Sitemap, Inhalte, CMS, Design System)
