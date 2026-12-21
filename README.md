@@ -17,7 +17,7 @@ Abgabe: 09.01.2027 · Livio Fretz
 
 ### Zugriff auf das Backend
 
-Die Website ist mit Webflow gebaut. Darum liegt in diesem Repository kein Quellcode, sondern die Dokumentation (so mit [NAME DOZENT] abgesprochen).
+Die Website ist mit Webflow gebaut. Darum liegt in diesem Repository kein Quellcode, sondern die Dokumentation (so mit Wolfgang abgesprochen).
 
 Über den **Sandbox-Link** oben öffnet sich das Projekt direkt im Webflow Designer. Dort sieht man alles, was sonst im Code stehen würde:
 
@@ -36,7 +36,7 @@ Die Website ist mit Webflow gebaut. Darum liegt in diesem Repository kein Quellc
 
 Mein persönliches Portfolio als Grafikdesigner. Ich zeige darauf meine Arbeiten in Branding, Webdesign & Webentwicklung, Creative Direction und Grafik. Das Ziel der Website ist, dass Unternehmerinnen und Unternehmer, denen gutes Design wichtig ist, über das Kontaktformular ein Projekt bei mir anfragen.
 
-Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie in Webflow komplett neu aufgebaut, mit eigenem Design System, CMS und eigenen Interaktionen. Gebaut habe ich sie im Stil von «Vibecoding»: Ich habe mit Claude (KI) gearbeitet, das über die Webflow-MCP-Schnittstelle direkt in meinem Webflow-Projekt bauen konnte. Ich habe die gestalterischen Entscheidungen getroffen, Referenzen geliefert, jede Etappe geprüft und Feedback gegeben.
+Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie in Webflow komplett neu aufgebaut, mit eigenem Design System, CMS und eigenen Interaktionen. Ich hbae bereits einige Kundenprojekte mit Webflow gebaut. Neu war nun, dass Claude einen MCP in Webflow bekommen hat. So wurde die Fleissarbeit einiges angenehmer. Die gestalterischen Entscheide habe immernoch ich getroffen, sowie Referenzen geliefert und jede Etappe geprüft und Feedback gegeben.
 
 ### Seiten
 
@@ -44,9 +44,9 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 - **Arbeiten**: Übersicht aller Projekte (aus dem CMS)
 - **Projekt-Vorlage**: Detailseite pro Projekt mit Hero-Video und Galerie
 - **Angebot**: Disziplinen und Ablauf einer Zusammenarbeit
-- **Über mich**: Porträt, Bio und Kunden als Scroll-Sequenz
+- **Über mich**: Porträt, Bio und Kunden als Scroll-Sequenz (Emojis bringen noch einen persönlichen Touch rein)
 - **Kontakt**: Anfrageformular
-- **Playground**: freie Arbeiten auf einer Drag-Fläche ([STATUS: noch Entwurf?])
+- **Playground**: freie Arbeiten auf einer Drag-Fläche (STATUS: noch Entwurf)
 - **404, Impressum, Datenschutz**
 
 ---
@@ -87,14 +87,7 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 7. Animationen und Interaktionen
 8. SEO-, Performance- und Barrierefreiheits-Check
 9. Veröffentlichung auf liviofretz.ch
-
-### Ergebnis-Check
-
-- PageSpeed (Desktop, Staging): Leistung, Barrierefreiheit und Best Practices je 100
-- Keine kaputten Links, eine H1 pro Seite, Skip-Link, Alt-Texte für alle Bilder
-- Farbkontraste nach WCAG 2.2 AA
-
-[SCREENSHOTS: z. B. docs/startseite.png, docs/variablen.png, docs/cms.png]
+   
 
 ---
 
