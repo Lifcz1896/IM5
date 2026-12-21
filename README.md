@@ -12,14 +12,14 @@ Abgabe: 09.01.2027 · Livio Fretz
 | | |
 |---|---|
 | **Live-Website** | https://www.liviofretz.ch |
-| **Staging (Webflow)** | [STAGING-LINK].webflow.io |
-| **Webflow Designer (nur lesen)** | [READ-ONLY-LINK] |
+| **Staging (Webflow)** | https://livios-portfolio-1d9146.webflow.io |
+| **Webflow Designer (nur lesen)** | [Sandbox-Link öffnen](https://preview.webflow.com/preview/livios-portfolio-1d9146?preview=ce899baf671c6a36bbbf04881add7d6e&workflow=preview) |
 
 ### Zugriff auf das Backend
 
 Die Website ist mit Webflow gebaut. Darum liegt in diesem Repository kein Quellcode, sondern die Dokumentation (so mit [NAME DOZENT] abgesprochen).
 
-Über den **Read-only-Link** oben öffnet sich das Projekt direkt im Webflow Designer. Dort sieht man alles, was sonst im Code stehen würde:
+Über den **Sandbox-Link** oben öffnet sich das Projekt direkt im Webflow Designer. Dort sieht man alles, was sonst im Code stehen würde:
 
 - **Navigator** (links): Seitenstruktur und HTML-Elemente
 - **Style-Panel** (rechts): Klassen und CSS
@@ -100,28 +100,26 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 
 ## Learnings
 
-[ENTWURF – bitte in eigenen Worten anpassen]
-
+- **Webflow und Claude sind zusammen ein starkes Team.** Mit dem nötigen Know-how lassen sich über den MCP Dinge bauen, die ich vorher alleine nicht geschafft hätte, zum Beispiel die Navigation, die Partikel im Hero oder die Zeichenfunktion im Footer.
+- **Webflow-Wissen bleibt wichtig.** Weil ich mich in Webflow auskenne, konnte ich kleinere Anpassungen direkt selbst machen, statt sie umständlich zu beschreiben. Das hat viel Zeit gespart.
+- **Fleissarbeit fällt weg.** Klassen anlegen, Variablen eintragen, CMS-Felder erstellen oder Texte einfügen übernimmt der MCP. So bleibt mehr Zeit für Gestaltung und Details.
+- **Webflow überzeugt mich nach wie vor.** Für mich gehört es zu den besten Tools auf dem Markt, und ich arbeite sehr gerne mit seiner einfachen, visuellen Oberfläche.
 - **Zuerst das System, dann die Seiten.** Weil Farben, Schriften und Abstände von Anfang an als Variablen angelegt waren, konnte ich später zum Beispiel die Schriften komplett wechseln, ohne jede Seite anzufassen.
 - **Eine klare Klassen-Logik spart Zeit.** Mit Client-First wusste ich bei jedem Element, wie es heissen muss und wo ich es finde.
 - **Mit KI bauen heisst vor allem gut beschreiben und genau prüfen.** Die Ergebnisse wurden besser, je präziser ich Referenzen und Wünsche formuliert habe. Ich musste trotzdem jede Etappe selbst im Browser und auf allen Breakpoints kontrollieren.
 - **Ein CMS denkt man vom Inhalt her.** Für Bilder und Videos habe ich eine eigene Collection «Medien» angelegt, statt eine Galerie pro Projekt. So kann ich die Reihenfolge und das Layout jedes Bildes frei steuern.
 - **Animation braucht Zurückhaltung.** Einige Ideen (Ladebildschirm, Farbwechsel beim Footer) habe ich gebaut und wieder entfernt, weil sie die Seite langsamer oder unruhiger gemacht haben.
 - **Barrierefreiheit und Datenschutz gehören von Anfang an dazu**: Kontraste, Tastaturbedienung, reduzierte Bewegung, selbst gehostete Schriften.
-- [EIGENES LEARNING]
 
 ---
 
 ## Schwierigkeiten
 
-[ENTWURF – bitte prüfen und ergänzen]
-
-- **Grenzen der Webflow-Schnittstelle**: Einige Einstellungen konnte die KI nicht selbst setzen, zum Beispiel CMS-Filter («aktuelles Projekt»), Optionen in Dropdowns oder `clamp()`-Werte in Variablen. Für Filter und Verknüpfungen musste ich selbst im Designer klicken, die Dropdowns sind jetzt eigener Code, und die Schriftgrössen wechseln pro Breakpoint statt fliessend.
+- **Grenzen des MCP**: Der MCP kann nicht alles, was im Webflow Designer möglich ist. Einige Anpassungen habe ich darum von Hand gemacht. Nicht setzen liessen sich zum Beispiel, CMS-Filter («aktuelles Projekt»), Optionen in Dropdowns oder `clamp()`-Werte in Variablen. Für Filter und Verknüpfungen musste ich selbst im Designer klicken, die Dropdowns sind jetzt eigener Code, und die Schriftgrössen wechseln pro Breakpoint statt fliessend.
 - **Bilder und Videos hochladen**: Der Upload aus der KI-Umgebung zu Webflow war blockiert. Ich habe die Medien darum selbst hochgeladen.
-- **Navigation**: Die Navigation habe ich mehrmals neu gebaut (Ziehen, dann Klicken, dann Ein- und Ausblenden des Playgrounds), bis sie sich richtig angefühlt hat.
+- **Mehrere Anläufe bis zum Ziel**: Einige Funktionen brauchten mehrere Versuche, bis sie so aussahen und sich so anfühlten, wie ich sie mir vorgestellt hatte. Die Navigation habe ich zum Beispiel mehrmals neu gebaut (zuerst zum Ziehen, dann zum Klicken), und Ideen wie ein Ladebildschirm flogen nach dem Testen wieder raus.
 - **Kleine Fehler mit grosser Wirkung**: Ein Tippfehler im Navigationslink (`/arebiten`) führte auf die 404-Seite. Die Website war anfangs auf Englisch eingestellt (`lang="en"`), was für Screenreader und SEO falsch war.
 - **Performance gegen Wirkung**: Videos, Partikel und Animationen sehen gut aus, kosten aber Ladezeit. Ich musste Bilder komprimieren, Videos ohne Ton und klein exportieren und Effekte pausieren, wenn sie nicht sichtbar sind.
-- [EIGENE SCHWIERIGKEIT]
 
 ---
 
