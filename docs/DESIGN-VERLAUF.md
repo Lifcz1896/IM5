@@ -33,7 +33,7 @@ Die Screenshots zeigen den **aktuellen Stand** der Live-Website (www.liviofretz.
 
 **Verlauf**
 - **v1 (20.10.)**: klassische Navigation, Logo links, drei Links, Button rechts
-- **v2 (20.10.)**: Lineal und Band nach Vorbild dejiajetomobi.com, das Band liess sich mit der Maus ziehen
+- **v2 (20.10.)**: Lineal und Band, das Band liess sich mit der Maus ziehen
 - **v3 (20.10.)**: Ziehen entfernt. Neu: Klick, das Band läuft als Schleife
 - **v4 (27.10.)**: Playground kurz als sechster Eintrag, dann wieder entfernt (nur noch im Footer)
 
@@ -82,7 +82,7 @@ Die Screenshots zeigen den **aktuellen Stand** der Live-Website (www.liviofretz.
 - Rückseite der Karten mit meinem Logo
 
 **Verlauf**
-- **v1 (19.10.)**: Idee nach eduardbodak.com, angepasst mit sichtbaren Pfeil-Buttons statt eigenem «Drag»-Cursor
+- **v1 (19.10.)**: Angepasst mit sichtbaren Pfeil-Buttons statt eigenem «Drag»-Cursor
 - Ohne JavaScript oder mit reduzierter Bewegung: einfache Kartenliste
 
 ---
@@ -112,7 +112,7 @@ Gut sichtbar in den Screenshots oben: Titel in **Karla**, Text in **Inconsolata*
 
 **Verlauf**
 - **v1 (19.10.)**: klassischer Footer mit Einleitungstext, E-Mail und Links
-- **v2 (19.10.)**: Aufbau nach yuhsinlin.com: Status «Offen für neue Projekte», Einladung zum Zeichnen, grosses Logo
+- **v2 (19.10.)**: Status «Offen für neue Projekte», Einladung zum Zeichnen, grosses Logo
 - **v3 (20.10.)**: Titel entfernt, Stift-Icon wackelt, Hinweis erscheint beim Hover
 - **Verworfen (28.10.)**: Die ganze Seite wurde beim Erreichen des Footers dunkel. Nach dem Testen wieder entfernt
 
@@ -130,7 +130,7 @@ Gut sichtbar in den Screenshots oben: Titel in **Karla**, Text in **Inconsolata*
 
 **Verlauf**
 - **v1 (20.10.)**: einfache Liste, Inhalte aus dem CMS
-- **v2 (28.10.)**: Hover-Zeilen nach chitt.co, neue CMS-Felder für Bilder, neue Collection «Ablauf»
+- **v2 (28.10.)**: Hover-Zeilen, neue CMS-Felder für Bilder, neue Collection «Ablauf»
 
 ---
 
@@ -175,7 +175,7 @@ Gut sichtbar in den Screenshots oben: Titel in **Karla**, Text in **Inconsolata*
 - Links zur Startseite und zu allen Arbeiten
 
 **Verlauf**
-- **v1 (20.10.)**: Idee nach hejlfoundation.org, umgesetzt im eigenen Stil
+- **v1 (20.10.)**: Idee umgesetzt im eigenen Stil
 
 ---
 
@@ -195,6 +195,6 @@ Gut sichtbar in den Screenshots oben: Titel in **Karla**, Text in **Inconsolata*
 Noch nicht veröffentlicht, darum ohne Screenshot. Die Links zeigen vorerst auf eine «Bald verfügbar»-Seite.
 
 **Verlauf**
-- **v1 (27.10.)**: endlose Fläche mit Bildern zum Ziehen, nach k-wu.com/playground
+- **v1 (27.10.)**: endlose Fläche mit Bildern zum Ziehen
 - **v2 (27.10.)**: Raster mit 4 × 5 Kacheln folgt dem Mauszeiger, Kacheln neigen sich in 3D. Mobile: Kartenstapel beim Scrollen
 - **v3 (27.10.)**: Raster mehrmals verkleinert, bis Tempo und Neigung gepasst haben
