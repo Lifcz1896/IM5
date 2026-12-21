@@ -1,9 +1,6 @@
 # IM5 – Portfolio Livio Fretz
 
-> **Entwurf** – Stellen in [ECKIGEN KLAMMERN] ergänze ich noch.
-
-Leistungsnachweis IM5 · Bachelor Multimedia Production · FH Graubünden
-Abgabe: 09.01.2027 · Livio Fretz
+Leistungsnachweis IM5 · mmp24c1 · FH Graubünden
 
 ---
 
@@ -34,7 +31,7 @@ Die Website ist mit Webflow gebaut. Darum liegt in diesem Repository kein Quellc
 
 ## Kurzbeschreibung
 
-Mein persönliches Portfolio als Grafikdesigner. Ich zeige darauf meine Arbeiten in Branding, Webdesign & Webentwicklung, Creative Direction und Grafik. Das Ziel der Website ist, dass Unternehmerinnen und Unternehmer, denen gutes Design wichtig ist, über das Kontaktformular ein Projekt bei mir anfragen.
+Ich habe mein persönliches Portfolio als Grafikdesigner mit Webflow erstellt. Ich zeige darauf meine Arbeiten in Branding, Webdesign & Webentwicklung, Creative Direction und Grafik. Das Ziel der Website ist, dass Unternehmerinnen und Unternehmer, denen gutes Design wichtig ist, über das Kontaktformular ein Projekt bei mir anfragen.
 
 Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie in Webflow komplett neu aufgebaut, mit eigenem Design System, CMS und eigenen Interaktionen. Ich hbae bereits einige Kundenprojekte mit Webflow gebaut. Neu war nun, dass Claude einen MCP in Webflow bekommen hat. So wurde die Fleissarbeit einiges angenehmer. Die gestalterischen Entscheide habe immernoch ich getroffen, sowie Referenzen geliefert und jede Etappe geprüft und Feedback gegeben.
 
@@ -119,8 +116,7 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 ## Ressourcen
 
 **Werkzeuge**
-- [Webflow](https://webflow.com) und [Webflow University](https://university.webflow.com)
-- [Webflow MCP Server](https://developers.webflow.com)
+- [Webflow](https://webflow.com) 
 - [Claude](https://claude.ai) (Anthropic) als KI-Partner
 - [GSAP](https://gsap.com) für Animationen
 - [Client-First](https://finsweet.com/client-first) von Finsweet als Klassen-System
@@ -130,17 +126,6 @@ Die alte Version meiner Website lief auf Framer. Für dieses Modul habe ich sie 
 **Schriften und Icons**
 - [Karla](https://fonts.google.com/specimen/Karla) und [Inconsolata](https://fonts.google.com/specimen/Inconsolata) (SIL Open Font License)
 - [Phosphor Icons](https://phosphoricons.com)
-
-**Gestalterische Referenzen**
-- https://dejiajetomobi.com/design (Navigation)
-- https://www.extrafazant.nl
-- https://www.elespacio.net
-- https://www.krystofjezek.com
-- https://k-wu.com/playground (Playground)
-- https://chitt.co (Angebot-Liste)
-- https://eduardbodak.com (Disziplinen-Karten)
-- https://danielsun.space (Partikel im Hero)
-- [WEITERE RESSOURCEN, z. B. Tutorials, Unterrichtsmaterial]
 
 ---
 
